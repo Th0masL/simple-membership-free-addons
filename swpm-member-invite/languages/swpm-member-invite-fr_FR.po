@@ -1,0 +1,253 @@
+# This file is distributed under the same license as the SWPM Member Invite plugin.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: French\n"
+"Last-Translator: Th0masL\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-12 02:10+0200\n"
+"POT-Creation-Date: 2026-12-12T01:04:18+02:00\n"
+"Project-Id-Version: SWPM Member Invite 1.0\n"
+"Report-Msgid-Bugs-To: https://simple-membership-plugin.com/\n"
+"X-Domain: swpm-member-invite\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: swpm-member-invite.php:3
+msgid "SWPM Member Invite"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: swpm-member-invite.php:4
+#: swpm-member-invite.php:7
+msgid "https://simple-membership-plugin.com/"
+msgstr ""
+
+#. Description of the plugin
+#: swpm-member-invite.php:5
+msgid "Simple Membership plugin addon to invite people by email to a membership level, without a payment. The invited person gets a unique link and completes the registration (username and password), like a member who paid."
+msgstr "Extension de Simple Membership pour inviter des personnes par e-mail à un niveau d’abonnement, sans paiement. La personne invitée reçoit un lien unique et crée son compte (identifiant et mot de passe), comme un membre qui a payé."
+
+#. Author of the plugin
+#: swpm-member-invite.php:6
+msgid "wp.insider, Th0masL"
+msgstr ""
+
+#: swpm-member-invite.php:65
+msgid "{site_name}: your account is waiting for you"
+msgstr "{site_name} : votre compte vous attend"
+
+#: swpm-member-invite.php:69
+msgid ""
+"Hello {first_name},\n"
+"\n"
+"You have received an invitation to create an account on the {site_name} website.\n"
+"\n"
+"Click this link to create your account:\n"
+"{reg_link}\n"
+"\n"
+"See you soon on {site_name}!"
+msgstr "Bonjour {first_name},\n\nVous avez reçu une invitation pour créer un compte sur le site {site_name}.\n\nCliquez sur ce lien pour créer votre compte :\n{reg_link}\n\nÀ bientôt sur {site_name} !"
+
+#: swpm-member-invite.php:84
+msgid "Member Invite Addon Settings"
+msgstr "Réglages des invitations de membres"
+
+#: swpm-member-invite.php:88
+msgid "Invitation Email Subject"
+msgstr "Objet de l’e-mail d’invitation"
+
+#: swpm-member-invite.php:94
+msgid "Invitation Email Body"
+msgstr "Texte de l’e-mail d’invitation"
+
+#: swpm-member-invite.php:97
+msgid "Sent when you invite someone from the \"Invite Members\" menu. {reg_link} is the unique link to complete the registration (it must be in the email). You can also use {site_name}, {first_name}, {last_name}, {email}, {membership_level_name} and the other email merge tags of Simple Membership. Leave the fields empty to use the default text."
+msgstr "Envoyé quand vous invitez quelqu’un depuis le menu « Inviter des membres ». {reg_link} est le lien unique pour terminer l’inscription (il doit être dans l’e-mail). Vous pouvez aussi utiliser {site_name}, {first_name}, {last_name}, {email}, {membership_level_name} et les autres balises des e-mails de Simple Membership. Laissez les champs vides pour utiliser le texte par défaut."
+
+#: swpm-member-invite.php:202
+msgid "Please enter a valid email address."
+msgstr "Saisissez une adresse e-mail valide."
+
+#: swpm-member-invite.php:206
+msgid "Please select a membership level."
+msgstr "Choisissez un niveau d’abonnement."
+
+#: swpm-member-invite.php:209
+msgid "The registration page URL is not set (Simple Membership > Settings > General Settings > Pages Settings)."
+msgstr "L’adresse de la page d’inscription n’est pas réglée (Simple Membership > Paramètres > Réglages généraux > Réglages des pages)."
+
+#: swpm-member-invite.php:216
+msgid "An invitation was already sent to this email address and is not used yet. You can send it again with the \"Resend\" button below."
+msgstr "Une invitation a déjà été envoyée à cette adresse et n’a pas encore été utilisée. Vous pouvez la renvoyer avec le bouton « Renvoyer » ci-dessous."
+
+#. translators: %d: member ID.
+#: swpm-member-invite.php:219
+#, php-format
+msgid "This email address belongs to a member who has not completed the registration yet (member ID: %d)."
+msgstr "Cette adresse appartient à un membre qui n’a pas encore terminé son inscription (membre nº %d)."
+
+#. translators: %d: member ID.
+#: swpm-member-invite.php:222
+#, php-format
+msgid "This email address already belongs to a member (member ID: %d). To give this member access to another membership level, edit the member."
+msgstr "Cette adresse appartient déjà à un membre (membre nº %d). Pour lui donner accès à un autre niveau d’abonnement, modifiez ce membre."
+
+#. translators: %s: WordPress username.
+#: swpm-member-invite.php:234
+#, php-format
+msgid "This email address belongs to an existing WordPress user (%s). The registration would be refused."
+msgstr "Cette adresse appartient à un utilisateur WordPress existant (%s). L’inscription serait refusée."
+
+#: swpm-member-invite.php:261
+msgid "Could not create the member record. Enable the debug log file then try again to get more details."
+msgstr "Impossible de créer la fiche du membre. Activez le journal de débogage, puis réessayez pour avoir plus de détails."
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:291
+#, php-format
+msgid "The invitation for %s was created, but the email could not be sent. Try again with the \"Resend\" button, or copy the registration link below and send it yourself."
+msgstr "L’invitation pour %s a été créée, mais l’e-mail n’a pas pu être envoyé. Réessayez avec le bouton « Renvoyer », ou copiez le lien d’inscription ci-dessous et envoyez-le vous-même."
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:298
+#, php-format
+msgid "Invitation sent to %s."
+msgstr "Invitation envoyée à %s."
+
+#: swpm-member-invite.php:477
+#: swpm-member-invite.php:553
+msgid "Invite Members"
+msgstr "Inviter des membres"
+
+#: swpm-member-invite.php:489
+#: swpm-member-invite.php:541
+msgid "You do not have permission to perform this action."
+msgstr "Vous n’avez pas l’autorisation de faire cette action."
+
+#: swpm-member-invite.php:512
+#: swpm-member-invite.php:524
+msgid "This invitation does not exist or was already used."
+msgstr "Cette invitation n’existe pas ou a déjà été utilisée."
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:516
+#, php-format
+msgid "The email to %s could not be sent. You can copy the registration link below and send it yourself."
+msgstr "L’e-mail pour %s n’a pas pu être envoyé. Vous pouvez copier le lien d’inscription ci-dessous et l’envoyer vous-même."
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:519
+#, php-format
+msgid "Invitation sent again to %s."
+msgstr "Invitation renvoyée à %s."
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:527
+#, php-format
+msgid "Invitation for %s cancelled. Its link no longer works."
+msgstr "Invitation pour %s annulée. Son lien ne fonctionne plus."
+
+#: swpm-member-invite.php:559
+msgid "Invite someone to a membership level without a payment. The person receives an email with a unique link and creates their account (username and password) with it. The membership level is set by the invitation."
+msgstr "Invitez quelqu’un à un niveau d’abonnement, sans paiement. La personne reçoit un e-mail avec un lien unique et crée son compte avec ce lien. Le niveau d’abonnement est fixé par l’invitation."
+
+#. translators: %s: link to the settings page.
+#: swpm-member-invite.php:564
+#, php-format
+msgid "You can change the text of the invitation email in %s."
+msgstr "Vous pouvez modifier le texte de l’e-mail d’invitation dans %s."
+
+#: swpm-member-invite.php:565
+msgid "Settings > Addons Settings"
+msgstr "Paramètres > Configuration des modules complémentaires"
+
+#: swpm-member-invite.php:570
+msgid "Send an Invitation"
+msgstr "Envoyer une invitation"
+
+#: swpm-member-invite.php:572
+msgid "Create a membership level first."
+msgstr "Créez d’abord un niveau d’abonnement."
+
+#: swpm-member-invite.php:580
+#: swpm-member-invite.php:621
+msgid "Email"
+msgstr "E-mail"
+
+#: swpm-member-invite.php:584
+msgid "First Name"
+msgstr "Prénom"
+
+#: swpm-member-invite.php:586
+msgid "Optional. Used in the email ({first_name}) and to fill in the registration form."
+msgstr "Facultatif. Utilisé dans l’e-mail ({first_name}) et pour remplir le formulaire d’inscription."
+
+#: swpm-member-invite.php:589
+msgid "Last Name"
+msgstr "Nom"
+
+#: swpm-member-invite.php:591
+msgid "Optional."
+msgstr "Facultatif."
+
+#: swpm-member-invite.php:594
+#: swpm-member-invite.php:623
+msgid "Membership Level"
+msgstr "Niveau d’abonnement"
+
+#: swpm-member-invite.php:597
+msgid "Select a level"
+msgstr "Choisir un niveau"
+
+#: swpm-member-invite.php:606
+msgid "Send the Invitation"
+msgstr "Envoyer l’invitation"
+
+#: swpm-member-invite.php:610
+msgid "Invitations Not Used Yet"
+msgstr "Invitations pas encore utilisées"
+
+#: swpm-member-invite.php:615
+msgid "No invitation is waiting."
+msgstr "Aucune invitation en attente."
+
+#: swpm-member-invite.php:617
+msgid "When the person creates their account, the invitation leaves this list and the person appears in the members list. You can also send the registration link yourself (it works for one account only)."
+msgstr "Quand la personne crée son compte, l’invitation quitte cette liste et la personne apparaît dans la liste des membres. Vous pouvez aussi envoyer le lien d’inscription vous-même (il ne sert que pour un seul compte)."
+
+#: swpm-member-invite.php:622
+msgid "Name"
+msgstr "Nom"
+
+#: swpm-member-invite.php:624
+msgid "Invited"
+msgstr "Invité le"
+
+#: swpm-member-invite.php:625
+msgid "Last Email Sent"
+msgstr "Dernier e-mail"
+
+#: swpm-member-invite.php:626
+msgid "Registration Link"
+msgstr "Lien d’inscription"
+
+#: swpm-member-invite.php:627
+msgid "Actions"
+msgstr "Actions"
+
+#: swpm-member-invite.php:649
+msgid "Resend"
+msgstr "Renvoyer"
+
+#: swpm-member-invite.php:651
+msgid "Cancel this invitation? Its link will no longer work."
+msgstr "Annuler cette invitation ? Son lien ne fonctionnera plus."
+
+#: swpm-member-invite.php:655
+msgid "Cancel"
+msgstr "Annuler"

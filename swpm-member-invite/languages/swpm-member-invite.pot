@@ -1,0 +1,252 @@
+# Copyright (C) 2026 wp.insider, Th0masL
+# This file is distributed under the same license as the SWPM Member Invite plugin.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-12T01:04:18+02:00\n"
+"Project-Id-Version: SWPM Member Invite 1.0\n"
+"Report-Msgid-Bugs-To: https://simple-membership-plugin.com/\n"
+"X-Domain: swpm-member-invite\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: swpm-member-invite.php:3
+msgid "SWPM Member Invite"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: swpm-member-invite.php:4
+#: swpm-member-invite.php:7
+msgid "https://simple-membership-plugin.com/"
+msgstr ""
+
+#. Description of the plugin
+#: swpm-member-invite.php:5
+msgid "Simple Membership plugin addon to invite people by email to a membership level, without a payment. The invited person gets a unique link and completes the registration (username and password), like a member who paid."
+msgstr ""
+
+#. Author of the plugin
+#: swpm-member-invite.php:6
+msgid "wp.insider, Th0masL"
+msgstr ""
+
+#: swpm-member-invite.php:65
+msgid "{site_name}: your account is waiting for you"
+msgstr ""
+
+#: swpm-member-invite.php:69
+msgid ""
+"Hello {first_name},\n"
+"\n"
+"You have received an invitation to create an account on the {site_name} website.\n"
+"\n"
+"Click this link to create your account:\n"
+"{reg_link}\n"
+"\n"
+"See you soon on {site_name}!"
+msgstr ""
+
+#: swpm-member-invite.php:84
+msgid "Member Invite Addon Settings"
+msgstr ""
+
+#: swpm-member-invite.php:88
+msgid "Invitation Email Subject"
+msgstr ""
+
+#: swpm-member-invite.php:94
+msgid "Invitation Email Body"
+msgstr ""
+
+#: swpm-member-invite.php:97
+msgid "Sent when you invite someone from the \"Invite Members\" menu. {reg_link} is the unique link to complete the registration (it must be in the email). You can also use {site_name}, {first_name}, {last_name}, {email}, {membership_level_name} and the other email merge tags of Simple Membership. Leave the fields empty to use the default text."
+msgstr ""
+
+#: swpm-member-invite.php:202
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: swpm-member-invite.php:206
+msgid "Please select a membership level."
+msgstr ""
+
+#: swpm-member-invite.php:209
+msgid "The registration page URL is not set (Simple Membership > Settings > General Settings > Pages Settings)."
+msgstr ""
+
+#: swpm-member-invite.php:216
+msgid "An invitation was already sent to this email address and is not used yet. You can send it again with the \"Resend\" button below."
+msgstr ""
+
+#. translators: %d: member ID.
+#: swpm-member-invite.php:219
+#, php-format
+msgid "This email address belongs to a member who has not completed the registration yet (member ID: %d)."
+msgstr ""
+
+#. translators: %d: member ID.
+#: swpm-member-invite.php:222
+#, php-format
+msgid "This email address already belongs to a member (member ID: %d). To give this member access to another membership level, edit the member."
+msgstr ""
+
+#. translators: %s: WordPress username.
+#: swpm-member-invite.php:234
+#, php-format
+msgid "This email address belongs to an existing WordPress user (%s). The registration would be refused."
+msgstr ""
+
+#: swpm-member-invite.php:261
+msgid "Could not create the member record. Enable the debug log file then try again to get more details."
+msgstr ""
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:291
+#, php-format
+msgid "The invitation for %s was created, but the email could not be sent. Try again with the \"Resend\" button, or copy the registration link below and send it yourself."
+msgstr ""
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:298
+#, php-format
+msgid "Invitation sent to %s."
+msgstr ""
+
+#: swpm-member-invite.php:477
+#: swpm-member-invite.php:553
+msgid "Invite Members"
+msgstr ""
+
+#: swpm-member-invite.php:489
+#: swpm-member-invite.php:541
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: swpm-member-invite.php:512
+#: swpm-member-invite.php:524
+msgid "This invitation does not exist or was already used."
+msgstr ""
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:516
+#, php-format
+msgid "The email to %s could not be sent. You can copy the registration link below and send it yourself."
+msgstr ""
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:519
+#, php-format
+msgid "Invitation sent again to %s."
+msgstr ""
+
+#. translators: %s: email address.
+#: swpm-member-invite.php:527
+#, php-format
+msgid "Invitation for %s cancelled. Its link no longer works."
+msgstr ""
+
+#: swpm-member-invite.php:559
+msgid "Invite someone to a membership level without a payment. The person receives an email with a unique link and creates their account (username and password) with it. The membership level is set by the invitation."
+msgstr ""
+
+#. translators: %s: link to the settings page.
+#: swpm-member-invite.php:564
+#, php-format
+msgid "You can change the text of the invitation email in %s."
+msgstr ""
+
+#: swpm-member-invite.php:565
+msgid "Settings > Addons Settings"
+msgstr ""
+
+#: swpm-member-invite.php:570
+msgid "Send an Invitation"
+msgstr ""
+
+#: swpm-member-invite.php:572
+msgid "Create a membership level first."
+msgstr ""
+
+#: swpm-member-invite.php:580
+#: swpm-member-invite.php:621
+msgid "Email"
+msgstr ""
+
+#: swpm-member-invite.php:584
+msgid "First Name"
+msgstr ""
+
+#: swpm-member-invite.php:586
+msgid "Optional. Used in the email ({first_name}) and to fill in the registration form."
+msgstr ""
+
+#: swpm-member-invite.php:589
+msgid "Last Name"
+msgstr ""
+
+#: swpm-member-invite.php:591
+msgid "Optional."
+msgstr ""
+
+#: swpm-member-invite.php:594
+#: swpm-member-invite.php:623
+msgid "Membership Level"
+msgstr ""
+
+#: swpm-member-invite.php:597
+msgid "Select a level"
+msgstr ""
+
+#: swpm-member-invite.php:606
+msgid "Send the Invitation"
+msgstr ""
+
+#: swpm-member-invite.php:610
+msgid "Invitations Not Used Yet"
+msgstr ""
+
+#: swpm-member-invite.php:615
+msgid "No invitation is waiting."
+msgstr ""
+
+#: swpm-member-invite.php:617
+msgid "When the person creates their account, the invitation leaves this list and the person appears in the members list. You can also send the registration link yourself (it works for one account only)."
+msgstr ""
+
+#: swpm-member-invite.php:622
+msgid "Name"
+msgstr ""
+
+#: swpm-member-invite.php:624
+msgid "Invited"
+msgstr ""
+
+#: swpm-member-invite.php:625
+msgid "Last Email Sent"
+msgstr ""
+
+#: swpm-member-invite.php:626
+msgid "Registration Link"
+msgstr ""
+
+#: swpm-member-invite.php:627
+msgid "Actions"
+msgstr ""
+
+#: swpm-member-invite.php:649
+msgid "Resend"
+msgstr ""
+
+#: swpm-member-invite.php:651
+msgid "Cancel this invitation? Its link will no longer work."
+msgstr ""
+
+#: swpm-member-invite.php:655
+msgid "Cancel"
+msgstr ""
